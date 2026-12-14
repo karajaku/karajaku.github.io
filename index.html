@@ -11,8 +11,8 @@
 <meta name="theme-color" content="#f9faf6">
 <link rel="icon" href="mark.svg">
 <link rel="preload" href="assets/Pretendard-ExtraBold.subset.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=4">
-<script src="portfolio.js?v=4" defer></script>
+<link rel="stylesheet" href="style.css?v=5">
+<script src="portfolio.js?v=5" defer></script>
 </head>
 <body id="top">
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
@@ -20,6 +20,20 @@
 <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
 <symbol id="open" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
 <symbol id="print" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 17H2v-7l1-1h18l1 1v7h-4m-12-3h12v7H6zm12-2h1"/></symbol>
+<symbol id="crate" viewBox="0 0 94 84" stroke="none">
+<ellipse cx="47" cy="77" rx="41" ry="5" fill="#123f3220"/>
+<path d="M9 29h76v43H9z" fill="#b4753e"/>
+<g fill="#e64a36"><circle cx="29" cy="28" r="15"/><circle cx="63" cy="28" r="15"/></g>
+<circle cx="46" cy="20" r="16" fill="#ff7460"/>
+<path fill="#227556" d="M46 10Q31 14 30 2Q43 0 46 10M60 21q1-14 15-12-2 12-15 12M28 20Q14 21 14 9q12 0 14 11"/>
+<path d="M45 12l5-9" stroke="#6b4831" stroke-width="3"/>
+<path d="M5 33h84v18H5zm0 22h84v18H5z" fill="#efb76a"/>
+<path d="M9 33h11v42H9zm65 0h11v42H74z" fill="#d5904c"/>
+<path d="M32 45h30v16H32z" fill="#fff8dc"/><path d="M39 51h16m-16 5h10" stroke="#967242" stroke-width="2"/>
+</symbol>
+<symbol id="scope" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+<symbol id="flow" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="6" rx="1"/><path d="M12 8v4M5 16v-4h14v4"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="M12 2 3 6v6q1 7 9 10 8-3 9-10V6zM8 12l3 3 5-6"/></symbol>
 </defs></svg>
 <a class="skip" href="#main">본문 바로가기</a>
 <header><div class="wrap bar">
@@ -32,7 +46,7 @@
 <div class="hero-copy">
 <p class="role"><i></i>AI 프로젝트 기획 <span>·</span> QA 리드</p>
 <h1>일의 흐름을 설계하고,<br><em>AI로 구현을 이끕니다.</em></h1>
-<p class="bio">게임 QA 팀장과 PD를 거쳐 사내 업무 자동화를 기획하는 강재구입니다. 제가 요구사항과 검증 기준을 정하고, Claude Code와 Codex를 번갈아 활용해 구현을 맡깁니다.</p>
+<p class="bio">게임 QA 팀장과 PD를 거쳐 업무 자동화를 기획합니다. Claude Code와 Codex에 번갈아 구현을 맡기고, 제가 정한 기준으로 결과를 검증합니다.</p>
 <div class="actions"><a class="primary" href="#projects">프로젝트 보기 <svg class="down"><use href="#arrow"/></svg></a><a class="secondary" href="#career">경력 보기 <svg><use href="#arrow"/></svg></a></div>
 </div>
 <img class="studio" width="1536" height="1024" src="assets/studio.webp" alt="영업 지표와 게임 화면을 나란히 살펴보는 작업 공간 일러스트" fetchpriority="high">
@@ -49,133 +63,103 @@
 <div class="stats"><span>판매수량<strong>8개</strong></span><span>공급매출<strong>8,000원</strong></span><span>주문상세<strong>2건</strong></span></div>
 <svg class="chart" viewBox="0 0 400 62" preserveAspectRatio="none"><defs><linearGradient id="fade" x2="0" y2="1"><stop stop-color="#55cfa5" stop-opacity=".6"/><stop offset="1" stop-color="#55cfa5" stop-opacity=".06"/></linearGradient></defs><path d="M0 12H400M0 34H400M0 56H400" stroke="#dce9e1" stroke-dasharray="4 3"/><path d="M0 52 64 31 130 40 198 18 262 31 328 13 400 4V62H0Z" fill="url(#fade)"/><path d="M0 52 64 31 130 40 198 18 262 31 328 13 400 4" fill="none" stroke="#06835f" stroke-width="3"/></svg></div>
 </div></div>
-<div class="cardtext"><span>농산물 소싱 · 유통 업무 자동화</span><h3>산지온 <small>(가칭)</small></h3><p>매입처별 공급가 비교부터 발주 배정, 출고·청구 대조까지 업무 기준을 정하고 AI에 구현을 맡겼습니다. 전 직원이 이 시스템으로 영업 데이터를 확인합니다.</p><b class="read">소싱부터 정산까지 <svg class="down"><use href="#arrow"/></svg></b></div>
+<div class="cardtext"><span>농산물 소싱 · 유통 업무 자동화</span><h3>산지온 <small>(가칭)</small><svg class="down"><use href="#arrow"/></svg></h3><p>전 직원이 영업 실적을 확인하는 사내 시스템</p></div>
 </a></article>
 <article>
 <a href="#game" class="card" aria-label="잿불 대장간 프로젝트 본문으로 이동">
 <div class="cover game-cover" aria-hidden="true"><i class="sprite stone"></i><i class="sprite dragon"></i><i class="sprite wolf"></i></div>
-<div class="cardtext"><span>개인 웹 RPG · AI 개발 협업 도구</span><h3>잿불 대장간 </h3><p>게임을 만들면서 기획과 구현, 검증 이력을 연결하는 협업 도구를 설계했습니다. 이를 독립된 AI 전용 개발 엔진으로 발전시킬 계획입니다.</p><b class="read">협업 도구와 게임 제작 과정 <svg class="down"><use href="#arrow"/></svg></b></div>
+<div class="cardtext"><span>개인 웹 RPG · AI 개발 협업 도구</span><h3>잿불 대장간<svg class="down"><use href="#arrow"/></svg></h3><p>기획부터 원화 검수까지 연결한 AI 협업 도구</p></div>
 </a></article>
 </div>
 
 <nav class="jump" aria-label="작업 사례 바로가기"><a href="#farm">산지온</a><a href="#game">잿불 대장간</a><a href="#motion">동작 비교</a><a href="#career">경력 <svg class="down"><use href="#arrow"/></svg></a></nav>
 <article id="farm" class="story" aria-labelledby="farmname">
-<div class="story-head">
-<div><span class="label">01 &nbsp; / &nbsp; 농산물 소싱 · 온라인 유통</span><h2 id="farmname">산지온 <small>(가칭)</small></h2></div>
-<p class="lead">발주할 때 예상한 금액과 청구액이 다르면 어디서 차이가 났을까요? 정산 실무를 바탕으로 매입처 선정부터 청구액 대조까지 업무 규칙을 정하고, AI가 구현한 결과를 주문 원본과 비교했습니다.</p>
-</div>
-<div class="pair">
-<div class="copy">
-<h3><span>01</span> 같은 규격끼리 공급가 비교</h3>
-<p>같은 사과도 한 상자의 중량과 등급이 다릅니다. 품종·등급·크기·중량을 구분하고 1kg당 공급가, 지난주 대비 가격, 품절 여부를 함께 보도록 했습니다. 상품명이 비슷해도 매입처 상품과의 연결을 확인한 뒤에만 발주합니다.</p>
-<h3><span>02</span> 세 상자를 어디에 맡길까?</h3>
-<p>하루 한도에서 이미 발주한 물량을 빼고 오래된 주문부터 배정합니다. 15kg 주문에 A 산지의 잔여 한도가 10kg이면 세 상자 모두 B 산지로 넘깁니다. A가 품절일 때도 같은 기준을 적용합니다.</p>
-<p>한 주문을 두 곳에 나누지 않습니다. 중량이 불분명하거나 대체할 산지가 없으면 발주를 보류하고 담당자가 확인합니다.</p>
-</div>
-<section class="sample" aria-label="가상 매입처별 발주 배정">
-<div class="sampletop"><b>사과 · 가정용 5kg</b><span>가상 자료로 재구성</span></div>
-<table><caption>공급가 비교와 발주 가능 중량</caption><thead><tr><th>매입처</th><th>상자당</th><th>1kg당</th><th>오늘 잔여</th></tr></thead>
-<tbody><tr><th>A 산지</th><td>15,000원</td><td>3,000원</td><td id="leftA">20kg</td></tr><tr><th>B 산지</th><td>16,000원</td><td>3,200원</td><td id="leftB">30kg</td></tr></tbody></table>
-<h4>가정용 사과 5kg 세 상자 발주</h4>
-<p>같은 규격을 취급하는 A, B 산지 순으로 배정합니다.</p>
-<div class="decision routing"><div role="group" aria-label="매입처 상황"><button aria-pressed="true">정상<span>A 산지 배정</span></button><button aria-pressed="false">한도 초과<span>B 산지 배정</span></button><button aria-pressed="false">품절<span>B 산지 배정</span></button><button aria-pressed="false">대안 없음<span>발주 보류</span></button></div>
-<div aria-live="polite"><strong>A 산지에 15kg 배정</strong><p>오늘 발주할 수 있는 20kg 안에 주문 전체가 들어갑니다. 우선순위가 높은 A 산지에 세 상자를 배정합니다.</p></div></div>
+<div class="story-head"><span class="label">01 &nbsp; / &nbsp; 산지온(가칭) · 농산물 유통</span>
+<h2 id="farmname">어느 산지에 발주할까?</h2>
+<p class="lead">공급가와 잔여 물량에 따른 배정 기준을 정하고 AI가 구현한 발주 기능을 검증했습니다.</p></div>
+<div class="farm-grid">
+<section class="panel sourcing">
+<div class="order"><svg aria-hidden="true"><use href="#crate"/></svg><div><span>가상 주문 · 가정용 사과</span><h3>5kg × 3상자 <em>15kg</em></h3></div></div>
+<div class="prices"><h4>같은 규격의 1kg당 공급가</h4>
+<div><b>A 산지</b><i style="--price:3000"></i><strong>3,000원</strong></div>
+<div><b>B 산지</b><i style="--price:3200"></i><strong>3,200원</strong></div></div>
+<div class="decision routing"><div role="group" aria-label="발주 경로 선택">
+<button aria-pressed="true">정상<span>A 산지</span></button>
+<button aria-pressed="false">한도 초과<span>B 산지</span></button>
+<button aria-pressed="false">품절<span>B 산지</span></button>
+<button aria-pressed="false">대안 없음<span>보류</span></button>
+</div><div aria-live="polite"><strong>A 산지에 15kg 배정</strong><p>잔여 20kg으로 세 상자를 모두 보낼 수 있습니다.</p></div></div>
 </section>
-</div>
-<div class="pair">
-<div class="copy">
-<h3><span>03</span> 판매주문과 매입발주 구분</h3>
-<p>고객의 주문과 상품을 조달하려고 보낸 발주가 한 목록에 섞여 있었습니다. 판매 실적에는 고객 주문만 반영하고, 연결 근거가 있는 매입발주를 따로 표시했습니다.</p>
-<p>송장이 비어 있어도 매입처가 이미 주문을 받았을 수 있어, 재발행 전에 기존 발주 기록을 확인하도록 했습니다.</p>
-</div>
-<div class="sample"><div class="sampletop"><b>중복 발주를 막는 세 가지 판단</b><span>가상 주문</span></div>
-<div class="decision reissue"><div role="group" aria-label="발주 예시"><button aria-pressed="true">접수 불명<span>재발행 보류</span></button><button aria-pressed="false">같은 요청 재시도<span>기존 파일 반환</span></button><button aria-pressed="false">동시 요청<span>한 건만 발행</span></button></div>
-<div aria-live="polite"><strong>재발행 보류</strong><p>송장이 없어도 접수됐을 수 있습니다. 담당자가 기존 발주 기록과 접수 근거를 확인합니다.</p></div></div>
-</div>
-</div>
-<div class="pair">
-<div class="copy">
-<h3><span>04</span> 발주 당시 금액과 청구액 대조</h3>
-<p>가격이 바뀐 뒤에도 지난 발주를 설명할 수 있도록 발주 시점의 수량과 단가를 보존했습니다. 정산할 때는 실제 출고량과 청구액, 추가 배송비를 대조합니다.</p>
-<div class="ledger"><span>발주 예상<b>45,000원</b></span><span>청구 합계<b>48,000원</b></span><span>확인할 차액<b>+3,000원</b></span></div>
-<p class="caption">가상 정산 예시 · A 산지 세 상자에 추가 배송비 3,000원이 붙은 경우입니다.</p>
-</div>
-<div class="copy">
-<h3><span>05</span> 전 직원이 보는 영업 실적</h3>
-<p>전 직원이 같은 기준으로 영업 데이터를 확인합니다. 쇼핑몰별로 판매수량, 주문 상세 건수와 공급매출을 구분하고, 금액 미확인과 0원을 따로 표시했습니다. 주문이 들어오는 당일은 마감 실적 비교에서 제외했습니다.</p>
-<div class="note"><b>가상 주문 3,000건으로 검증</b><p>발주서를 다시 열어 원본과 건수를 대조하고 우편번호 앞자리 0과 수량 합산도 확인했습니다.</p></div>
-</div>
-</div>
+<div class="side">
+<section class="panel settle"><span class="label">정산 · A 산지 가상 예시</span><h3>청구액이 <em>3,000원</em> 더 나온 이유</h3>
+<div class="sum"><span>발주액<b>45,000원</b></span><i>+</i><span>배송비<b>3,000원</b></span><i>=</i><span>청구액<b>48,000원</b></span></div>
+<div class="stack" aria-hidden="true"></div></section>
+<section class="panel duplicate"><h3>중복 발주를 막는 세 가지 기준</h3>
+<div class="decision reissue"><div role="group" aria-label="발주 예시">
+<button aria-pressed="true">접수 불명<span>재발행 보류</span></button>
+<button aria-pressed="false">재시도<span>기존 파일 반환</span></button>
+<button aria-pressed="false">동시 요청<span>한 건만 발행</span></button>
+</div><div aria-live="polite"><strong>재발행 보류</strong><p>송장이 비어 있어도 주문이 접수됐을 수 있습니다.</p></div></div></section>
+</div></div>
+<div class="impact"><div><span>실제 사용</span><b>전 직원</b><p>매입발주를 제외한 판매 실적 조회</p></div>
+<div><span>가상 주문 검증</span><b>3,000건</b><p>발주서 건수·수량·우편번호 대조</p></div></div>
 </article>
-
 <article id="game" class="story" aria-labelledby="gamename">
-<div class="story-head">
-<div><span class="label">02 &nbsp; / &nbsp; 개인 웹 RPG · PD와 게임 기획</span><h2 id="gamename">잿불 대장간 <small>n7</small></h2></div>
-<p class="lead">AI에 같은 기획을 반복해서 설명하다 보니, 지난번에 결정한 내용과 실제 게임에 반영된 내용을 함께 볼 필요가 생겼습니다. 그래서 게임 제작에 쓸 협업 도구를 먼저 설계했습니다.</p>
-</div>
-<div class="pair">
-<div class="copy">
-<h3>한 장면에서 다음 작업까지</h3>
-<p>제가 게임의 방향과 작업 순서, 통과 기준을 정합니다. Claude Code와 Codex를 번갈아 쓰면서 기획안 작성과 검토는 서로 다른 에이전트에 맡겼습니다. 구현 전에는 기획을, 구현 후에는 실제 동작의 변화를 확인했습니다.</p>
-<div class="future"><span>앞으로의 계획</span><h3>독립된 AI 전용 개발 엔진으로</h3><p>지금은 잿불 대장간 전용 도구입니다. 게임 고유의 규칙과 공통 개발 절차를 분리해, 다른 프로젝트에서도 요구사항과 결정 이력, AI 작업 지시, 검증 결과를 한곳에서 관리할 수 있도록 발전시킬 계획입니다.</p></div>
-</div>
-<div class="engine"><div class="sampletop"><b>대장간 · 첫 검 세공</b><span>협업 흐름 재구성</span></div>
-<div class="decision board"><div role="group" aria-label="협업 단계"><button aria-pressed="true">흐름<span>첫 검을 세공하는 장면 선택</span></button><button aria-pressed="false">모듈<span>기획서·구현 파일·검사 항목 연결</span></button><button aria-pressed="false">결정<span>결정 이력과 실제 동작 대조</span></button><button aria-pressed="false">후속 작업<span>수정 범위와 통과 기준 기록</span></button></div>
-<div aria-live="polite"><strong>플레이어가 하는 일에서 출발합니다</strong><p>대장간에서 첫 검을 세공하는 단계를 고릅니다. 이 단계에서 플레이어가 무엇을 결정하고, 어떤 기능들이 함께 작동하는지 확인합니다.</p></div></div></div>
-</div>
-<div class="pair art">
-<div class="copy"><h3>이끼숲 몬스터 11종의 원화와 동작 검수</h3>
-<p>협업 도구에 지역별 공통 화풍과 몬스터별 특징을 나눠 기록했습니다. 두 조건을 조합해 AI 작업 지시문을 만들고, 새 원화가 오면 이전 시안과 나란히 놓고 수정 이유를 남겼습니다.</p>
-<p>실제 전투 화면에서도 실루엣이 구분되는지, 공격이 의도한 횟수로 보이는지 정지 화면과 재생 화면을 비교했습니다.</p></div>
-<div class="workshots"><figure><a href="assets/board.png" target="_blank" rel="noopener"><img src="assets/board.png" loading="lazy" width="1440" height="960" alt="협업 보드에서 분홍 젤리곰 원화 시안과 수정 내역을 비교하는 화면"></a><figcaption>몬스터 제작 탭 · 연구용 시안과 검토 이력</figcaption></figure>
+<div class="story-head"><span class="label">02 &nbsp; / &nbsp; 잿불 대장간 · 개인 웹 RPG</span>
+<h2 id="gamename">게임 개발을 위해 만든 AI 협업 도구</h2>
+<p class="lead">AI가 다음 작업에서도 지난 결정을 참고하도록 기획과 검증 이력을 연결했습니다.</p></div>
+<div class="production">
+<div class="workshots"><figure><a href="assets/board.png" target="_blank" rel="noopener"><img src="assets/board.png" loading="lazy" width="1440" height="960" alt="협업 보드에서 분홍 젤리곰 원화 시안과 수정 내역을 비교하는 화면"></a><figcaption>직접 설계한 협업 도구 · 원화 시안과 검토 이력</figcaption></figure>
 <figure><a href="assets/battle.png" target="_blank" rel="noopener"><img src="assets/battle.png" loading="lazy" width="390" height="844" alt="이끼숲에서 용과 전투 중인 게임 화면"></a><figcaption>전투 검증 화면</figcaption></figure></div>
-</div>
+<div class="engine"><h3>첫 검 세공으로 보는 협업 과정</h3>
+<div class="decision board"><div role="group" aria-label="협업 단계">
+<button aria-pressed="true">장면 선택<span>첫 검 세공</span></button>
+<button aria-pressed="false">자료 연결<span>기획서와 검사 항목</span></button>
+<button aria-pressed="false">결정 대조<span>기획과 실제 동작</span></button>
+<button aria-pressed="false">다음 작업<span>수정 범위와 통과 기준</span></button>
+</div><div aria-live="polite"><strong>플레이어의 선택</strong><p>첫 검을 세공할 때 어떤 기능이 함께 작동하는지 봅니다.</p></div></div></div></div>
+<div class="roadmap"><div><span>현재</span><b>잿불 대장간 전용 협업 도구</b></div><svg aria-hidden="true"><use href="#arrow"/></svg><div><span>앞으로의 계획</span><b>여러 프로젝트에 쓸 독립 AI 전용 개발 엔진</b></div></div>
 <div id="motion" class="motion">
-<div class="motion-info"><span class="label">잿불 대장간 &nbsp; / &nbsp; 애니메이션 검수</span>
-<h3>한 번의 공격이 <br>두 번처럼 보인 이유</h3>
-<p>옥발 두더지는 공격이 끝난 뒤 앞발을 더 높이 들었습니다. 두 번째 공격처럼 보여, 세 번째 컷에서 앞발을 들어 올리고 네 번째 컷에서 바로 내리도록 수정 요청했습니다.</p>
-<p class="hint">두 시안의 3번과 4번 컷을 비교해 보세요.</p>
-</div>
+<div class="motion-info"><span class="label">이끼숲 몬스터 11종 · 원화와 동작 검수</span>
+<h3>한 번의 공격이<br> 두 번처럼 보였습니다</h3>
+<p>옥발 두더지의 앞발을 3번 컷에서 들고 4번에서 바로 내리도록 수정 요청했습니다.</p></div>
 <div class="player">
 <div class="screens" role="img" aria-label="옥발 두더지 공격 동작의 여섯 컷 중 네 번째 컷. 이전과 수정 시안 비교"><div>수정 전 · 6차<i class="old"></i></div><div>수정 후 · 7차<i class="new"></i></div></div>
 <div class="controls"><button id="play" type="button" aria-pressed="false">▶ 느리게 재생</button><div class="frames" role="group" aria-label="컷 선택">
 <button aria-label="1번 컷" aria-pressed="false">1</button><button aria-label="2번 컷" aria-pressed="false">2</button><button aria-label="3번 컷" aria-pressed="false">3</button><button aria-label="4번 컷" aria-pressed="true">4</button><button aria-label="5번 컷" aria-pressed="false">5</button><button aria-label="6번 컷" aria-pressed="false">6</button>
 </div></div></div></div>
 
-<div class="pair qa">
-<div class="copy"><h3>QA 사례 · 보관함 입력 누락</h3>
-<p>자동 사냥 중 보관함 버튼을 누르고 화면이 갱신된 뒤 손을 떼자 입력이 사라졌습니다. 화면 갱신 때 버튼이 교체돼 클릭이 끝까지 전달되지 않는 것을 확인하고 AI에 기존 버튼을 유지하도록 요청했습니다.</p>
-<p>Chrome과 WebKit에서 한 번 눌러 열기, 버튼 밖에서 떼어 취소하기, 같은 전투로 복귀하기를 확인하고 v3.24.11을 배포했습니다.</p>
+<div class="qa">
+<div><span class="label">QA · 자동 사냥 중 입력 누락</span><h3>보관함이 한 번에 열리도록</h3>
+<p>화면이 갱신돼도 버튼을 유지하게 수정하고, 열기·취소·전투 복귀를 검증했습니다.</p>
 <a class="primary" href="https://karajaku.github.io/emberforge-play/" target="_blank" rel="noopener">공개 게임 플레이 <svg><use href="#open"/></svg></a></div>
-<figure><a href="assets/game-input.png" target="_blank" rel="noopener"><img src="assets/game-input.png" loading="lazy" width="976" height="358" alt="수정 전후 보관함 안내 말풍선의 위치 비교"></a><figcaption>왼쪽 v3.24.10 · 오른쪽 v3.24.11. 화면은 안내 위치의 변화이며, 입력 동작은 별도로 검증했습니다.</figcaption></figure>
-</div>
+<figure><a href="assets/game-input.png" target="_blank" rel="noopener"><img src="assets/game-input.png" loading="lazy" width="976" height="358" alt="수정 전후 보관함 안내 말풍선의 위치 비교"></a><figcaption>안내 위치 변경 전·후 &nbsp; / &nbsp; 입력 동작은 Chrome·WebKit에서 별도 검증</figcaption></figure></div>
 </article>
 </section>
 <section id="process" class="tone"><div class="wrap block">
 <div class="section-head"><h2>일하는 방식</h2><div class="rule"></div><span class="mono">PROCESS</span></div>
 <div class="steps">
-<div><span>01</span><h3>먼저 위험을 찾습니다</h3><p>송장이 비어 있어도 거래처는 주문을 받았을 수 있습니다. 같은 주문이 두 번 나가지 않도록 사람이 확인해야 하는 조건부터 구분합니다.</p></div>
-<div><span>02</span><h3>AI에 맡길 일을 나눕니다</h3><p>두 도구가 같은 업무 규칙과 결정 기록을 참조하도록 합니다. 기획과 검토는 독립된 에이전트에 맡기고, 각 작업의 변경 범위와 통과 기준을 정합니다.</p></div>
-<div><span>03</span><h3>사용자의 마지막 행동까지 봅니다</h3><p>발주 파일을 다시 열어 우편번호와 수량을 확인하고, 게임에서는 보관함을 닫은 후에도 같은 전투로 돌아오는지 살핍니다.</p></div>
-</div>
-</div></section>
+<div><svg><use href="#scope"/></svg><h3>기준 수립</h3><p>예외 상황과 통과 조건을 정합니다.</p></div>
+<div><svg><use href="#flow"/></svg><h3>AI 작업 관리</h3><p>기획과 검토를 서로 다른 에이전트에 맡깁니다.</p></div>
+<div><svg><use href="#check"/></svg><h3>결과 검증</h3><p>같은 조건에서 변경 전후를 비교합니다.</p></div>
+</div></div></section>
 <section class="wrap block" id="career">
 <div class="section-head"><h2>주요 경력</h2><div class="rule"></div><button id="print"><svg><use href="#print"/></svg>이력서 인쇄</button></div>
 <div class="history">
-<div><time>2026.04.30 – 현재</time><h3>농산물 소싱·온라인 유통회사<small>정산 · 사내 시스템 기획 및 관리</small></h3><p>정산 실무를 바탕으로 사내 시스템 산지온(가칭)을 기획했습니다. 매입처별 가격 비교, 품절·중량별 발주 배정과 청구 대조 기준을 정하고 AI의 구현 결과를 검증합니다.</p></div>
-<div><time>2023.10 – 2025.01</time><h3>프렌클리<small>개발팀 QA 팀장</small></h3><p>메신저 파피루스와 슬롯 게임 코인크래프트의 출시 전 검사 절차를 정비했습니다. 자동화 환경을 관리하고 보안과 기기 호환성을 검증했습니다.</p></div>
-<div><time>2020.03 – 2023.03</time><h3>플레이링스<small>QA 팀장 · 신규 프로젝트 팀장</small></h3><p>북미 서비스 Rock’n Cash Casino의 QA 팀을 구성했습니다. 이후 No Pickles의 기획과 일정을 맡아 Facebook 인스턴트 게임으로 출시하고 초기 운영을 이끌었습니다.</p></div>
-<div><time>2019.08 – 2020.02</time><h3>라티스글로벌커뮤니케이션스<small>외주 QA 팀장</small></h3><p>고객사별 테스트 전략을 세우고 검사 결과와 개별 결함을 함께 확인할 수 있도록 보고서 양식을 표준화했습니다.</p></div>
-<div><time>2016.08 – 2018.06</time><h3>아이지에스<small>QA 팀장</small></h3><p>넷마블 프로젝트의 QA를 총괄했습니다. 중국·필리핀 QA 센터와 테스트 절차를 맞추고 프로젝트별 일정과 테스트 케이스를 관리했습니다.</p></div>
-<div><time>2014.11 – 2016.05</time><h3>빅맨게임즈<small>기획 QA 팀장</small></h3><p>여러 PC가 동시에 사용자처럼 바카라와 슬롯을 플레이하도록 자동화해 장시간 멀티플레이에서 발생하는 결함을 발견했습니다. iOS·Android·Facebook 웹 동시 출시를 맡았습니다.</p></div>
+<div><time>2026.04.30 – 현재</time><h3>농산물 소싱·온라인 유통회사<small>정산 · 사내 시스템 기획 및 관리</small></h3><p><span class="short">산지온(가칭) 발주·정산 기준 설계 및 AI 구현 결과 검증</span><span class="print-copy">정산 실무를 바탕으로 사내 시스템 산지온(가칭)을 기획했습니다. 매입처별 가격 비교, 품절·중량별 발주 배정과 청구 대조 기준을 정하고 AI의 구현 결과를 검증합니다.</span></p></div>
+<div><time>2023.10 – 2025.01</time><h3>프렌클리<small>개발팀 QA 팀장</small></h3><p><span class="short">파피루스·코인크래프트 출시 검증 및 자동화 환경 관리</span><span class="print-copy">메신저 파피루스와 슬롯 게임 코인크래프트의 출시 전 검사 절차를 정비했습니다. 자동화 환경을 관리하고 보안과 기기 호환성을 검증했습니다.</span></p></div>
+<div><time>2020.03 – 2023.03</time><h3>플레이링스<small>QA 팀장 · 신규 프로젝트 팀장</small></h3><p><span class="short">북미 게임 QA 팀 구성, No Pickles 기획·출시 총괄</span><span class="print-copy">북미 서비스 Rock’n Cash Casino의 QA 팀을 구성했습니다. 이후 No Pickles의 기획과 일정을 맡아 Facebook 인스턴트 게임으로 출시하고 초기 운영을 이끌었습니다.</span></p></div>
+<div><time>2019.08 – 2020.02</time><h3>라티스글로벌커뮤니케이션스<small>외주 QA 팀장</small></h3><p><span class="short">고객사별 테스트 전략 수립 및 결과 보고서 표준화</span><span class="print-copy">고객사별 테스트 전략을 세우고 검사 결과와 개별 결함을 함께 확인할 수 있도록 보고서 양식을 표준화했습니다.</span></p></div>
+<div><time>2016.08 – 2018.06</time><h3>아이지에스<small>QA 팀장</small></h3><p><span class="short">넷마블 QA 총괄 및 중국·필리핀 센터 간 검증 절차 통일</span><span class="print-copy">넷마블 프로젝트의 QA를 총괄했습니다. 중국·필리핀 QA 센터와 테스트 절차를 맞추고 프로젝트별 일정과 테스트 케이스를 관리했습니다.</span></p></div>
+<div><time>2014.11 – 2016.05</time><h3>빅맨게임즈<small>기획 QA 팀장</small></h3><p><span class="short">여러 PC의 자동 플레이로 장시간 멀티플레이 결함 발견</span><span class="print-copy">여러 PC가 동시에 사용자처럼 바카라와 슬롯을 플레이하도록 자동화해 장시간 멀티플레이에서 발생하는 결함을 발견했습니다. iOS·Android·Facebook 웹 동시 출시를 맡았습니다.</span></p></div>
 </div>
 <div id="previous"><h3 class="prior-title">이전 경력 <span>2007 – 2014</span></h3>
 <div class="history">
-<div><time>2013.11 – 2014.07</time><h3>피버스튜디오<small>QA 주임</small></h3><p>‘구해줘! 마녀의 숲’의 1인 QA로 기능·호환성 검증과 심의 대응을 맡아 iOS와 Android 버전을 동시에 출시했습니다.</p></div>
-<div><time>2012.06 – 2013.09</time><h3>드림익스큐션<small>기획 QA</small></h3><p>워록의 국내외 업데이트를 검증하고 SVN과 Redmine으로 테스트 자료와 결함 이력을 공유했습니다.</p></div>
-<div><time>2011.07 – 2012.05</time><h3>제페토<small>QA 파트장</small></h3><p>포인트 블랭크의 국가별 검증 절차를 마련하고 부정행위 대응 시스템의 기획과 검증에 참여했습니다.</p></div>
-<div><time>2009.05 – 2011.04</time><h3>조이맥스<small>QA</small></h3><p>실크로드의 국내외 업데이트와 범피크래쉬의 개발 초기부터 상용화까지 QA를 맡았습니다.</p></div>
-<div><time>2007.07 – 2008.12</time><h3>구름<small>사업 파트장</small></h3><p>신규 게임 홍보와 커뮤니티 운영을 담당하고 출시작 검증에 참여했습니다.</p></div>
+<div><time>2013.11 – 2014.07</time><h3>피버스튜디오<small>QA 주임</small></h3><p><span class="short">1인 QA로 iOS·Android 동시 출시 담당</span><span class="print-copy">‘구해줘! 마녀의 숲’의 1인 QA로 기능·호환성 검증과 심의 대응을 맡아 iOS와 Android 버전을 동시에 출시했습니다.</span></p></div>
+<div><time>2012.06 – 2013.09</time><h3>드림익스큐션<small>기획 QA</small></h3><p><span class="short">워록 국내외 업데이트 검증</span><span class="print-copy">워록의 국내외 업데이트를 검증하고 SVN과 Redmine으로 테스트 자료와 결함 이력을 공유했습니다.</span></p></div>
+<div><time>2011.07 – 2012.05</time><h3>제페토<small>QA 파트장</small></h3><p><span class="short">포인트 블랭크 국가별 QA 및 부정행위 대응 검증</span><span class="print-copy">포인트 블랭크의 국가별 검증 절차를 마련하고 부정행위 대응 시스템의 기획과 검증에 참여했습니다.</span></p></div>
+<div><time>2009.05 – 2011.04</time><h3>조이맥스<small>QA</small></h3><p><span class="short">실크로드 업데이트와 범피크래쉬 상용화 검증</span><span class="print-copy">실크로드의 국내외 업데이트와 범피크래쉬의 개발 초기부터 상용화까지 QA를 맡았습니다.</span></p></div>
+<div><time>2007.07 – 2008.12</time><h3>구름<small>사업 파트장</small></h3><p><span class="short">신규 게임 홍보·커뮤니티 운영 및 출시 검증</span><span class="print-copy">신규 게임 홍보와 커뮤니티 운영을 담당하고 출시작 검증에 참여했습니다.</span></p></div>
 </div></div>
 <div class="cert"><h3>자격</h3><p>ISTQB Foundation Level (2011) &nbsp; · &nbsp; 정보처리기능사 (2002) &nbsp; · &nbsp; 컴퓨터그래픽스운용기능사 (2002)</p></div>
 </section>

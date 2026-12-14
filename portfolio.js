@@ -27,7 +27,7 @@ cuts.forEach((b,i) => b.onclick = () => { stop(); setFrame(i); });
 document.addEventListener('visibilitychange', () => { if(document.hidden) stop(); });
 new IntersectionObserver(([entry])=>{ if(!entry.isIntersecting) stop(); }).observe(views);
 
-function example(selector, alternatives, select) {
+function example(selector, alternatives) {
   const section = document.querySelector(selector);
   const choices = [...section.querySelectorAll('button')];
   const result = section.querySelector('strong');
@@ -35,24 +35,20 @@ function example(selector, alternatives, select) {
   choices.forEach((b,i) => b.onclick = () => {
     choices.forEach(c=>c.setAttribute('aria-pressed',String(c===b)));
     [result.textContent,result.nextElementSibling.textContent]=answers[i];
-    select?.(i);
   });
 }
 example('.reissue',[
-  ['기존 파일 반환','발주서 생성에 성공했지만 파일을 받지 못한 경우입니다. 같은 요청을 다시 보내면 처음 만든 파일을 돌려줍니다.'],
-  ['한 건만 발행','같은 주문에 서로 다른 발행 요청이 동시에 들어오면 하나만 처리합니다. 가상 주문으로 두 요청을 보냈을 때 나머지 한 건은 차단됐습니다.']
+  ['기존 파일 반환','같은 요청을 다시 보내면 처음 만든 발주서를 돌려줍니다.'],
+  ['한 건만 발행','두 요청이 겹치면 나머지 한 건은 차단합니다.']
 ]);
 example('.routing',[
-  ['B 산지에 15kg 배정','A 산지의 오늘 한도 20kg 중 10kg을 이미 발주했습니다. 남은 10kg에 세 상자가 모두 들어가지 않아 주문 전체를 다음 순위인 B 산지로 넘깁니다.'],
-  ['A 산지 품절 · B 산지에 배정','A 산지의 공급가가 더 낮아도 품절된 규격은 건너뜁니다. 같은 규격을 공급할 수 있는 B 산지에 세 상자를 배정합니다.'],
-  ['발주 보류 · 담당자 확인','A 산지는 10kg만 남았고 B 산지는 품절입니다. 주문을 대기 목록에 남기고 담당자가 다른 매입처를 선택할 수 있게 합니다.']
-], i => {
-  document.getElementById('leftA').textContent=['20kg','10kg','품절','10kg'][i];
-  document.getElementById('leftB').textContent=i===3?'품절':'30kg';
-});
+  ['B 산지에 15kg 배정','A 산지에 10kg만 남아 주문 전체를 B로 넘깁니다.'],
+  ['A 산지 품절 · B 산지에 배정','같은 규격을 공급할 수 있는 B로 세 상자를 보냅니다.'],
+  ['발주 보류 · 담당자 확인','A는 10kg만 남고 B는 품절이라 다른 산지를 찾습니다.']
+]);
 example('.board',[
-  ['관련 기획과 구현·검사를 함께 찾습니다','‘검 세공·옵션’ 모듈을 열면 기준 기획서와 관련 구현 파일, 검사 항목이 연결됩니다. 변경을 요청할 때 어떤 기능까지 다시 확인할지 정하는 근거입니다.'],
-  ['결정한 일과 반영한 일을 구별합니다','관련 결정을 열어 현재 동작과 맞는지 대조합니다. 아직 반영하지 않은 결정은 따로 남기고, 오래된 기준이 연결돼 있으면 그 이유와 수정 의견을 기록합니다.'],
-  ['피드백이 다음 작업의 출발점이 됩니다','검토한 항목에 의견과 새 결정을 남깁니다. 다음 AI 작업에서는 그 기록을 바탕으로 수정 범위와 통과 조건을 정하고, 변경 뒤 같은 조건에서 결과를 다시 확인합니다.']
+  ['관련 기획과 검사','세공 옵션을 바꾸기 전에 다시 검사할 기능을 찾습니다.'],
+  ['결정과 반영 여부','아직 게임에 반영되지 않은 결정을 따로 남깁니다.'],
+  ['피드백을 작업 지시로','수정 후 같은 조건에서 다시 검증합니다.']
 ]);
 document.getElementById('print').onclick=()=>window.print();
