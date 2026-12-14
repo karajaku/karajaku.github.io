@@ -104,6 +104,30 @@ figcaption{font-size:14px;color:var(--muted);margin-top:8px;line-height:1.5}
 .decision button{font-size:15px;padding:11px 14px;border-radius:7px;font-weight:650;background:white}
 .decision button[aria-pressed=true]{background:var(--green);color:white}
 .decision p{margin-top:4px}
+.card h3 small{font-size:.68em;margin-left:5px;color:var(--muted);font-weight:570;letter-spacing:-.02em}
+.card h3 svg{margin-left:auto}
+.read{display:inline-flex;align-items:center;gap:7px;margin-top:13px;font-size:15px;color:var(--green)}
+.read svg{transition:.2s}.card:hover .read svg{transform:translateX(5px)}
+.story h4{font-size:19px;letter-spacing:-.035em;margin:19px 0 7px}
+.note,.future{padding:18px 21px;border-radius:13px;background:#f0f7f3;margin:18px 0}
+.note b{display:block;margin-bottom:4px;color:#00654c}.note p+b{margin-top:16px}
+.sample,.engine{margin:18px 0;background:#f7faf8;border:1px solid #d4e7de;padding:19px;border-radius:13px}
+.sampletop,.ledger{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.sampletop b{font-size:18px}.sampletop span,.caption{font-size:14px;color:#526861}
+table{border-collapse:collapse;width:100%;text-align:right;font-size:15px}
+caption{text-align:left;margin:9px 0 5px;font-size:14px;color:var(--muted)}
+td,th{border-bottom:1px solid #dbe7e1;padding:10px 3px;width:25%;font-variant-numeric:tabular-nums}
+thead{color:var(--green)}tr th:first-child{text-align:left}
+.sample .decision,.engine .decision{padding:0;background:none}
+.decision>div:first-child button{border:1px solid #bcd7cc}
+.decision>div:first-child button[aria-pressed=true]{border-color:var(--green)}
+.sample .decision [aria-live],.engine [aria-live]{background:white;padding:16px;border-radius:10px;border-left:4px solid #118266}
+.sample strong,.engine strong{color:#00654c;font-size:17px}
+.ledger{padding:18px;margin:14px 0 5px;background:var(--wash);border-radius:12px}
+.ledger span{font-size:14px;color:var(--muted)}.ledger b{display:block;color:var(--green);font-size:21px;margin-top:5px}
+.future{background:#173932;color:#fff;padding:23px}.future span{font-weight:680;color:#a1e4cb;font-size:14px}
+.future h3{margin:7px 0 10px}.future p{color:#e1f0e7}
+.story p+.primary{margin-top:20px}
 @media(max-width:1000px){
 .wrap{width:91%}.intro{grid-template-columns:54% 46%}.bio{font-size:16px}
 .motion{padding:32px;gap:4%;grid-template-columns:41fr 59fr}.motion p{font-size:16px}.motion h3{font-size:26px}
@@ -131,6 +155,10 @@ footer .wrap{flex-wrap:wrap;padding:24px 0;gap:16px}footer b{display:none}footer
 .story{padding-top:24px}.story .lead{font-size:17px}.story h3{font-size:21px}.decision{padding:15px 11px}.decision button{padding:10px 8px;font-size:14px}
 }
 @media(max-width:525px){
+.note,.future,.engine,.sample{padding:15px 12px}.sampletop{flex-wrap:wrap;gap:4px 10px}
+.sampletop span{font-size:12px}.sampletop b{font-size:16px}.sample h4{font-size:17px}table{font-size:13px;letter-spacing:-.035em}
+.sample .decision [aria-live],.engine [aria-live]{padding:13px 10px}.story .decision>div:first-child button{padding:10px 7px;font-size:13px}
+.ledger{padding:13px 10px;gap:4px}.ledger b{font-size:clamp(14px,4.2vw,20px)}.ledger span{font-size:12px}
 nav{gap:14px}nav a:nth-child(2){display:none}.screens{gap:7px}.screens div{font-size:13px;padding:12px 0 14px}.screens i{width:84%}
 .controls{flex-wrap:nowrap}.frames{flex:1}.frames button{width:auto;flex:1;min-width:25px;font-size:14px}#play{font-size:13px;padding:0 10px}
 .dash{border-width:2px}.motion{padding:24px 16px}.mono{letter-spacing:.06em}
@@ -142,6 +170,7 @@ footer a{font-size:14px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @page{size:A4;margin:15mm}
 @media print{
+.read{display:none}.card h3{justify-content:flex-start}
 html,body{font-size:10pt;overflow:visible!important}header,footer,.actions,.studio,.role i,.mono,.rule,.motion,.cover,#print,dialog,svg,.skip{display:none!important}
 .wrap{width:100%;max-width:none}.intro,.hero,.block,.works{display:block;padding:0;border:none;background:white}.hero:before{display:none}
 .hero-copy:before{content:"강재구     /     nterrr@gmail.com     /     karajaku.github.io";display:block;font-size:14pt;font-weight:720;margin-bottom:5mm}
