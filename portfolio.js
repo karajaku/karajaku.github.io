@@ -27,58 +27,6 @@ cuts.forEach((b,i) => b.onclick = () => { stop(); setFrame(i); });
 document.addEventListener('visibilitychange', () => { if(document.hidden) stop(); });
 new IntersectionObserver(([entry])=>{ if(!entry.isIntersecting) stop(); }).observe(views);
 
-const cases = [...document.querySelectorAll('dialog')];
-let opener;
-function showCase(id, link) {
-  stop();
-  const next = document.getElementById(id);
-  if (link && !link.closest('dialog')) opener = link;
-  cases.forEach(d => {if(d.open && d!==next) d.close();});
-  if(next && cases.includes(next)) {
-    if (!next.open) next.showModal();
-    next.scrollTop = 0;
-  }
-}
-document.querySelectorAll('[data-case]').forEach(link => {
-  link.onclick = e => {
-    if(e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
-    e.preventDefault();
-    const id = link.dataset.case;
-    if (link.closest('dialog')) history.replaceState(history.state, '', '#' + id);
-    else history.pushState({caseView:true}, '', '#' + id);
-    showCase(id, link);
-  };
-});
-cases.forEach(d => {
-  d.onclick = e => {
-    if(e.target !== d) return;
-    const r=d.getBoundingClientRect();
-    if(e.clientX<r.left || e.clientX>r.right || e.clientY<r.top || e.clientY>r.bottom) d.close();
-  };
-  d.onclose = () => {
-    if (location.hash !== '#' + d.id) return;
-    if (history.state?.caseView) history.back();
-    else history.replaceState(null, '', '#projects');
-    if (opener) opener.focus({preventScroll:true});
-    else document.getElementById('projects').scrollIntoView();
-  };
-});
-const motionLink=document.querySelector('a[href="#motion"]');
-motionLink.onclick = e => {
-  e.preventDefault();
-  history.replaceState(null,'','#motion');
-  document.getElementById('game').close();
-  document.getElementById('motion').scrollIntoView({block:'center'});
-  play.focus({preventScroll:true});
-};
-function fromHash() {
-  const id=location.hash.slice(1);
-  if (cases.some(d=>d.id===id)) showCase(id);
-  else cases.forEach(d=>d.close());
-}
-fromHash();
-window.addEventListener('hashchange',fromHash);
-
 function example(selector, alternatives, select) {
   const section = document.querySelector(selector);
   const choices = [...section.querySelectorAll('button')];
@@ -107,8 +55,4 @@ example('.board',[
   ['결정한 일과 반영한 일을 구별합니다','관련 결정을 열어 현재 동작과 맞는지 대조합니다. 아직 반영하지 않은 결정은 따로 남기고, 오래된 기준이 연결돼 있으면 그 이유와 수정 의견을 기록합니다.'],
   ['피드백이 다음 작업의 출발점이 됩니다','검토한 항목에 의견과 새 결정을 남깁니다. 다음 AI 작업에서는 그 기록을 바탕으로 수정 범위와 통과 조건을 정하고, 변경 뒤 같은 조건에서 결과를 다시 확인합니다.']
 ]);
-const prior=document.getElementById('previous');
-let restore;
-window.addEventListener('beforeprint',()=>{restore=prior.open; prior.open=true;});
-window.addEventListener('afterprint',()=>{prior.open=restore;});
 document.getElementById('print').onclick=()=>window.print();
