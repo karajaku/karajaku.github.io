@@ -1,6 +1,6 @@
-@font-face{font-family:Pretendard;src:url(assets/Pretendard-Medium.subset.woff2) format('woff2');font-weight:100 530;font-display:swap}
-@font-face{font-family:Pretendard;src:url(assets/Pretendard-SemiBold.subset.woff2) format('woff2');font-weight:531 710;font-display:swap}
-@font-face{font-family:Pretendard;src:url(assets/Pretendard-ExtraBold.subset.woff2) format('woff2');font-weight:711 900;font-display:swap}
+@font-face{font-family:Pretendard;src:url(assets/Pretendard-Medium.subset.woff2?v=7) format('woff2');font-weight:100 530;font-display:swap}
+@font-face{font-family:Pretendard;src:url(assets/Pretendard-SemiBold.subset.woff2?v=7) format('woff2');font-weight:531 710;font-display:swap}
+@font-face{font-family:Pretendard;src:url(assets/Pretendard-ExtraBold.subset.woff2?v=7) format('woff2');font-weight:711 900;font-display:swap}
 :root{--ink:#16292d;--green:#007b60;--muted:#516064;--line:#dfe6e3;--wash:#f7faf6;--round:20px;--frame:60%}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -325,3 +325,66 @@ main{display:flex;flex-direction:column}.proof{display:none}#process{order:5;pad
 
 #previous{break-before:page}.prior-title{display:block;padding:0 0 3mm;font-size:15pt;border-bottom:1pt solid}
 }
+/* Product mapping, channel priorities, and shared game rules */
+@media screen{
+h1{font-size:clamp(31px,3.96vw,52px)}
+.match-map,.chain,.handoff,.craft-case,.sales-chart,.game-shots,.board-count{display:grid;align-items:center}
+.match-map{grid-template-columns:1fr 40px 1fr 40px 1fr;gap:18px;text-align:center;padding:22px 3%;border-radius:20px 20px 0 0;background:#edf7f2}
+.match-map>svg,.chain svg{width:28px;height:28px;color:var(--green);justify-self:center}
+.match-map span{display:block;font-size:15px;color:#246958;margin-bottom:6px;font-weight:620}
+.match-map b{display:block;font-size:19px;line-height:1.5}
+.pairing b{padding:6px 10px;background:white;border:1px solid #daebe1;border-radius:9px;margin-top:6px}
+.norm{background:#163f38;color:white;border-radius:15px;padding:14px 0}
+.norm span{color:#b9e7d3;margin:3px 0}
+.norm svg{height:63px;width:76px;stroke:none}
+.chain{grid-template-columns:1fr 40px 1fr 40px 1fr;gap:18px;padding:19px 3%;text-align:center;background:#d8f0e6;color:#194c40;border-radius:0 0 20px 20px;font-size:18px}
+.section-note{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap;margin:36px 0 16px}
+.section-note h3,.handoff h3{font-size:clamp(22px,2.2vw,28px);letter-spacing:-.045em}
+.section-note span{font-size:15px;color:var(--muted)}
+.sales-chart{grid-template-columns:1.75fr 1fr;gap:4%;border:1px solid var(--line);border-radius:18px;padding:22px}
+.sales-chart table{width:100%;border-collapse:collapse;font-size:16px;text-align:left}
+.sales-chart th,.sales-chart td{padding:11px 7px}
+.sales-chart tr+tr,.sales-chart tbody{border-top:1px solid var(--line)}
+.sales-chart thead{font-size:14px;color:var(--muted)}
+.sales-chart td b{display:inline-block;padding:4px 8px;border-radius:6px;color:#007253;background:#e6f6ed;font-size:15px}
+.sales-chart td .warn{background:#fff2d9;color:#7e4f0a}.sales-chart td .bad{background:#ffebe3;color:#9a3216}
+.sales-chart i{display:block;width:var(--size);max-width:140px;margin-top:6px;background:#50a48e;border-radius:8px;height:6px}
+.sales-chart td:nth-child(2){width:28%}
+.sales-chart>div b,.handoff b,.rules b{font-size:20px;line-height:1.4}
+.sales-chart p,.handoff p,.rules p{margin-top:6px;font-size:16px;line-height:1.6}
+.handoff{margin-top:22px;grid-template-columns:1fr 1fr 1fr;background:#f2f7fe;padding:25px 3%;gap:4%;border-radius:18px}
+.handoff .label,.handoff b{color:#235997}.handoff h3{margin-top:8px}
+.board-count{grid-template-columns:repeat(3,1fr);margin-bottom:12px;text-align:center;color:#58469b;background:#f2f0fc;padding:13px;border-radius:12px}
+.board-count span+span{border-left:1px solid #c6bee2}.board-count b{font-size:23px;margin-left:4px}
+.craft-case{grid-template-columns:1.72fr 1fr;gap:4%;background:#fff6e9;border-radius:20px;padding:2.4%}
+.game-shots{grid-template-columns:repeat(3,1fr);gap:3%;text-align:center}
+.game-shots figcaption{font-size:16px;color:#633919;font-weight:650}
+.rules>div{padding:15px 0}.rules>div+div{border-top:1px solid #e3d6c3}.rules b{color:#90440f}
+@media(max-width:1024px){
+.match-map,.chain{gap:6px;grid-template-columns:1fr 28px 1fr 28px 1fr}.match-map b,.chain{font-size:16px}
+.sales-chart,.craft-case{grid-template-columns:1fr;gap:17px}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.rules>div{padding:0}.rules>div+div{border:0}
+.handoff{grid-template-columns:1fr 1fr;gap:18px}.handoff>div:first-child{grid-column:1/-1}
+}
+@media(max-width:760px){
+h1{font-size:clamp(23px,7.35vw,43px)}
+.match-map{display:flex;flex-direction:column;padding:13px;gap:4px}
+.match-map>div{width:100%}.match-map>svg{transform:rotate(90deg);height:21px}
+.pairing{display:grid;grid-template-columns:1fr 1fr;gap:5px}.pairing span{grid-column:1/-1;margin-bottom:0}
+.pairing b{padding:7px 2px;margin:0;font-size:14px}
+.norm{display:flex;align-items:center;justify-content:center;gap:14px;padding:7px 0}
+.norm svg{height:47px;width:53px}.norm span{font-size:14px}
+.chain{font-size:14px;grid-template-columns:1fr 16px 1fr 16px 1fr;gap:3px;padding:12px 7px;line-height:1.4;text-wrap:balance}
+.chain svg{width:16px}
+.section-note{display:block;margin:25px 0 13px}.section-note span{display:block;font-size:14px;margin-top:6px;line-height:1.5}
+.sales-chart{padding:10px}.sales-chart table,.sales-chart thead,.sales-chart td b{font-size:clamp(12px,3.6vw,15px)}
+.sales-chart td,.sales-chart th{padding:10px 2px;white-space:nowrap}.sales-chart td b{padding:3px 4px}
+.sales-chart td:nth-child(2){width:24%}
+.sales-chart>div{padding:5px 4px}.sales-chart>div b,.handoff b,.rules b{font-size:17px}
+.sales-chart p,.handoff p,.rules p{font-size:15px;margin-top:3px}
+.handoff,.rules{grid-template-columns:1fr;gap:13px}.handoff{padding:18px}
+.board-count{padding:12px 3px;font-size:14px}.board-count b{font-size:18px}
+.craft-case{padding:14px}.game-shots{gap:5px}.game-shots figcaption{font-size:13px}
+}
+}
+.pairing small{display:block;font-weight:500;color:var(--muted);font-size:.92em}
